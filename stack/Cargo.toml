@@ -1,0 +1,12 @@
+[package]
+ name = "stack"
+ version = "0.1.0"
+ edition = "2021"
+ license = "MIT"
+
+[dependencies]
+ tun = { path = "../tun" }
+ ip = { path = "../ip" }
+ icmp = { path = "../icmp" }
+ udp = { path = "../udp" }
+ tcp = { path = "../tcp" }

@@ -1,0 +1,11 @@
+[workspace]
+ members = [
+  "cli",
+  "tun",
+  "ip",
+  "icmp",
+  "udp",
+  "tcp",
+  "stack",
+ ]
+ resolver = "2"

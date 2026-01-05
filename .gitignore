@@ -1,0 +1,9 @@
+/target/
+**/*.pdb
+**/*.ilk
+**/*.exe
+**/*.dll
+**/*.lib
+**/*.exp
+.vscode/
+.idea/
